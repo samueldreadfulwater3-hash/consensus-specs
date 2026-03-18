@@ -28,7 +28,7 @@ dependencies = [
 
 [project.optional-dependencies]
 test = [
-  "deepdiff==8.6.1",
+  "deepdiff==8.6.2",
   "pytest-cov==7.0.0",
   "pytest-html==4.1.1",
   "pytest-xdist==3.8.0",
